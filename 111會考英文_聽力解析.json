@@ -1,0 +1,578 @@
+{
+  "title": "111會考英文－聽力",
+  "level": "國中教育會考",
+  "skill_type": "listening",
+  "duration_minutes": 25,
+  "sections": [
+    {
+      "title": "辨識句意",
+      "skill_type": "listening",
+      "instructions": "每題播放兩次，選出最佳答案。",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "聆聽音檔，選出符合描述的圖片。",
+          "options": [
+            "女孩在室外撐傘",
+            "女孩在窗內看雨",
+            "女孩坐著低頭"
+          ],
+          "answer": "B",
+          "explanation": "圖中女孩在窗內看雨，符合人在室內的描述。 A 女孩在室外撐傘。 C 女孩坐著低頭，沒有窗戶。",
+          "option_explanations": {
+            "B": "圖中女孩在窗內看雨，符合人在室內的描述。",
+            "A": "女孩在室外撐傘。",
+            "C": "女孩坐著低頭，沒有窗戶。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "辨識句意"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-004.mp3",
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E8%81%BD%E5%8A%9B-%E5%9C%9601.png",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 2,
+          "prompt": "聆聽音檔，選出符合描述的圖片。",
+          "options": [
+            "盤上香蕉與桃子",
+            "籃中葡萄等水果",
+            "籃中香蕉與桃子"
+          ],
+          "answer": "C",
+          "explanation": "C 的水果放在籃中，可用容器及水果種類區分。 A 水果放在盤子上。 B 籃中可見葡萄等水果，與 C 不同。",
+          "option_explanations": {
+            "C": "C 的水果放在籃中，可用容器及水果種類區分。",
+            "A": "水果放在盤子上。",
+            "B": "籃中可見葡萄等水果，與 C 不同。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "辨識句意"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-005.mp3",
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E8%81%BD%E5%8A%9B-%E5%9C%9602.png",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 3,
+          "prompt": "聆聽音檔，選出符合描述的圖片。",
+          "options": [
+            "人已在船上",
+            "人在岸邊等上船",
+            "人在水中"
+          ],
+          "answer": "B",
+          "explanation": "B 的人站在岸邊靠近船，尚未上船。 A 人已在船上。 C 人在水中。",
+          "option_explanations": {
+            "B": "B 的人站在岸邊靠近船，尚未上船。",
+            "A": "人已在船上。",
+            "C": "人在水中。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "辨識句意"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-006.mp3",
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E8%81%BD%E5%8A%9B-%E5%9C%9603.png",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        }
+      ]
+    },
+    {
+      "title": "基本問答",
+      "skill_type": "listening",
+      "instructions": "每題播放兩次，選出最佳答案。",
+      "questions": [
+        {
+          "number": 4,
+          "prompt": "聆聽音檔，選出最適合的回應。",
+          "options": [
+            "It tastes good.",
+            "Sure, have it.",
+            "That’s too bad."
+          ],
+          "answer": "B",
+          "explanation": "Sure, have it 表示同意讓對方拿取。 A It tastes good 評價味道。 C That’s too bad 表示惋惜。",
+          "option_explanations": {
+            "B": "Sure, have it 表示同意讓對方拿取。",
+            "A": "It tastes good 評價味道。",
+            "C": "That’s too bad 表示惋惜。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "基本問答"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-008.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 5,
+          "prompt": "聆聽音檔，選出最適合的回應。",
+          "options": [
+            "Yes, I’m on my way.",
+            "OK, let’s take a rest.",
+            "Oh, it’s just over there."
+          ],
+          "answer": "C",
+          "explanation": "It’s just over there 指示位置。 A 表示正在前往。 B 建議休息。",
+          "option_explanations": {
+            "C": "It’s just over there 指示位置。",
+            "A": "表示正在前往。",
+            "B": "建議休息。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "基本問答"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-009.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 6,
+          "prompt": "聆聽音檔，選出最適合的回應。",
+          "options": [
+            "I haven’t heard about it.",
+            "That’s a good idea.",
+            "But the coat looks better."
+          ],
+          "answer": "B",
+          "explanation": "That’s a good idea 表示贊同建議。 A 表示沒聽過。 C 比較外套。",
+          "option_explanations": {
+            "B": "That’s a good idea 表示贊同建議。",
+            "A": "表示沒聽過。",
+            "C": "比較外套。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "基本問答"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-010.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 7,
+          "prompt": "聆聽音檔，選出最適合的回應。",
+          "options": [
+            "Almost every month.",
+            "Yeah, it’s getting cold.",
+            "I like shopping online."
+          ],
+          "answer": "A",
+          "explanation": "Almost every month 回答頻率，表示幾乎每個月。 B Yeah, it’s getting cold 描述天氣變冷。 C I like shopping online 表示喜歡網購。",
+          "option_explanations": {
+            "A": "Almost every month 回答頻率，表示幾乎每個月。",
+            "B": "Yeah, it’s getting cold 描述天氣變冷。",
+            "C": "I like shopping online 表示喜歡網購。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "基本問答"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-011.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 8,
+          "prompt": "聆聽音檔，選出最適合的回應。",
+          "options": [
+            "He was on her right.",
+            "That was her husband.",
+            "They were having dinner."
+          ],
+          "answer": "B",
+          "explanation": "That was her husband 辨認人物關係。 A 說明位置。 C 說明正在做的事。",
+          "option_explanations": {
+            "B": "That was her husband 辨認人物關係。",
+            "A": "說明位置。",
+            "C": "說明正在做的事。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "基本問答"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-012.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 9,
+          "prompt": "聆聽音檔，選出最適合的回應。",
+          "options": [
+            "At noon.",
+            "October 24.",
+            "Don’t be late."
+          ],
+          "answer": "A",
+          "explanation": "At noon 表示正午，回答時間。 B October 24 表示日期。 C Don’t be late 是提醒，不提供時間。",
+          "option_explanations": {
+            "A": "At noon 表示正午，回答時間。",
+            "B": "October 24 表示日期。",
+            "C": "Don’t be late 是提醒，不提供時間。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "基本問答"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-013.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 10,
+          "prompt": "聆聽音檔，選出最適合的回應。",
+          "options": [
+            "Yes, I’ll talk more about it.",
+            "Not really, I have a headache again.",
+            "Sorry, I didn’t use the right word."
+          ],
+          "answer": "B",
+          "explanation": "Not really, I have a headache again 表示否定並說頭又痛了。 A Yes, I’ll talk more about it 表示願意多談。 C Sorry, I didn’t use the right word 是為用詞道歉。",
+          "option_explanations": {
+            "A": "Yes, I’ll talk more about it 表示願意多談。",
+            "B": "Not really, I have a headache again 表示否定並說頭又痛了。",
+            "C": "Sorry, I didn’t use the right word 是為用詞道歉。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "基本問答"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-014.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 11,
+          "prompt": "聆聽音檔，選出最適合的回應。",
+          "options": [
+            "She’s busy, perhaps.",
+            "There’s no Miranda here.",
+            "I was looking for her, too."
+          ],
+          "answer": "C",
+          "explanation": "I was looking for her, too 表示自己也在找她。 A She’s busy, perhaps 推測她很忙。 B There’s no Miranda here 表示這裡沒有 Miranda。",
+          "option_explanations": {
+            "A": "She’s busy, perhaps 推測她很忙。",
+            "B": "There’s no Miranda here 表示這裡沒有 Miranda。",
+            "C": "I was looking for her, too 表示自己也在找她。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "基本問答"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-015.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        }
+      ]
+    },
+    {
+      "title": "言談理解",
+      "skill_type": "listening",
+      "instructions": "每題播放兩次，選出最佳答案。",
+      "questions": [
+        {
+          "number": 12,
+          "prompt": "聆聽對話或短文，選出最適合的答案。",
+          "options": [
+            "There is a sale on shoes.",
+            "The store will close soon.",
+            "Someone is looking for their child."
+          ],
+          "answer": "A",
+          "explanation": "There is a sale on shoes 表示鞋子特價。 B 說商店快關門。 C 說有人在找孩子。",
+          "option_explanations": {
+            "A": "There is a sale on shoes 表示鞋子特價。",
+            "B": "說商店快關門。",
+            "C": "說有人在找孩子。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "言談理解"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-016.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 13,
+          "prompt": "聆聽對話或短文，選出最適合的答案。",
+          "options": [
+            "On a bus.",
+            "At a bus stop.",
+            "In a restaurant."
+          ],
+          "answer": "B",
+          "explanation": "At a bus stop 表示在公車站候車。 A 表示已在公車上。 C 是餐廳。",
+          "option_explanations": {
+            "B": "At a bus stop 表示在公車站候車。",
+            "A": "表示已在公車上。",
+            "C": "是餐廳。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "言談理解"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-017.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 14,
+          "prompt": "聆聽對話或短文，選出最適合的答案。",
+          "options": [
+            "A writer.",
+            "A shop clerk.",
+            "A TV reporter. 4"
+          ],
+          "answer": "A",
+          "explanation": "A writer 指作家。 B 是店員。 C 是電視記者。",
+          "option_explanations": {
+            "A": "A writer 指作家。",
+            "B": "是店員。",
+            "C": "是電視記者。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "言談理解"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-018.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 15,
+          "prompt": "聆聽對話或短文，選出最適合的答案。",
+          "options": [
+            "They don’t like them very much.",
+            "The girl likes hers, but the boy doesn’t like his.",
+            "The boy likes his, but the girl doesn’t like hers."
+          ],
+          "answer": "A",
+          "explanation": "They don’t like them very much 表示兩人都不太喜歡。 B 只有男孩不喜歡。 C 只有女孩不喜歡。",
+          "option_explanations": {
+            "A": "They don’t like them very much 表示兩人都不太喜歡。",
+            "B": "只有男孩不喜歡。",
+            "C": "只有女孩不喜歡。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "言談理解"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-019.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 16,
+          "prompt": "聆聽對話或短文，選出最適合的答案。",
+          "options": [
+            "It is not good.",
+            "It is as good as before.",
+            "It is better than he hoped."
+          ],
+          "answer": "A",
+          "explanation": "It is not good 表示評價不好。 B 表示與以前一樣好。 C 表示比預期更好。",
+          "option_explanations": {
+            "A": "It is not good 表示評價不好。",
+            "B": "表示與以前一樣好。",
+            "C": "表示比預期更好。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "言談理解"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-020.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 17,
+          "prompt": "聆聽對話或短文，選出最適合的答案。",
+          "options": [
+            "Have lunch in Room 503.",
+            "Go to Room 401 for the talk.",
+            "Find someone in a red T-shirt."
+          ],
+          "answer": "A",
+          "explanation": "Have lunch in Room 503 指在 503 室用餐。 B 是去 401 室聽演講。 C 是找穿紅衣的人。",
+          "option_explanations": {
+            "A": "Have lunch in Room 503 指在 503 室用餐。",
+            "B": "是去 401 室聽演講。",
+            "C": "是找穿紅衣的人。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "言談理解"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-021.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 18,
+          "prompt": "聆聽對話或短文，選出最適合的答案。",
+          "options": [
+            "How to choose a good Christmas tree.",
+            "What to do when there is a fire in their home.",
+            "How to keep fire away from the Christmas tree."
+          ],
+          "answer": "C",
+          "explanation": "防止聖誕樹附近起火是預防措施。 A 著重挑選樹。 B 著重家中起火後的處理。",
+          "option_explanations": {
+            "C": "防止聖誕樹附近起火是預防措施。",
+            "A": "著重挑選樹。",
+            "B": "著重家中起火後的處理。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "言談理解"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-022.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 19,
+          "prompt": "聆聽對話或短文，選出最適合的答案。",
+          "options": [
+            "They are not young anymore.",
+            "They got burned by the scooter.",
+            "They do not have time to travel."
+          ],
+          "answer": "A",
+          "explanation": "They are not young anymore 指年紀已大。 B 表示被機車燙傷。 C 表示沒時間旅行。",
+          "option_explanations": {
+            "A": "They are not young anymore 指年紀已大。",
+            "B": "表示被機車燙傷。",
+            "C": "表示沒時間旅行。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "言談理解"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-023.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 20,
+          "prompt": "聆聽對話或短文，選出最適合的答案。",
+          "options": [
+            "Hank Biden died when Dark Mountain came out.",
+            "She likes Dark Mountain more than Sing with Me.",
+            "She thought Jason Smith appeared in Dark Mountain."
+          ],
+          "answer": "C",
+          "explanation": "She thought Jason Smith appeared in Dark Mountain 表示她原先認為該演員出演此片。 A 談另一人的死亡時間。 B 比較兩部片的喜好。",
+          "option_explanations": {
+            "C": "She thought Jason Smith appeared in Dark Mountain 表示她原先認為該演員出演此片。",
+            "A": "談另一人的死亡時間。",
+            "B": "比較兩部片的喜好。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "言談理解"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-024.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        },
+        {
+          "number": 21,
+          "prompt": "聆聽對話或短文，選出最適合的答案。",
+          "options": [
+            "Have dinner.",
+            "Go to a bookstore.",
+            "Buy movie tickets."
+          ],
+          "answer": "A",
+          "explanation": "Have dinner 指吃晚餐。 B 是去書店。 C 是買電影票。",
+          "option_explanations": {
+            "A": "Have dinner 指吃晚餐。",
+            "B": "是去書店。",
+            "C": "是買電影票。"
+          },
+          "skill_type": "listening",
+          "knowledge_points": [
+            "言談理解"
+          ],
+          "tags": [
+            "111會考",
+            "Listening"
+          ],
+          "audio_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111-025.mp3",
+          "analysis_note": "答案依官方答案表。選項說明依文字或圖片意義整理，尚未逐題核聽語音。"
+        }
+      ]
+    }
+  ]
+}
