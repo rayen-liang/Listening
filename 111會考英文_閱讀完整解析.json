@@ -1,0 +1,1246 @@
+{
+  "title": "111年國中教育會考英語科－閱讀",
+  "level": "國中教育會考",
+  "skill_type": "reading",
+  "duration_minutes": 60,
+  "sections": [
+    {
+      "title": "第一部分：單題",
+      "skill_type": "reading",
+      "instructions": "依題意選出最佳答案。第1題請參閱原試題圖片。",
+      "pdf_url": "111年/111P_English.pdf",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Look at the picture. The woman is putting ______ on the cake.",
+          "options": [
+            "candles",
+            "forks",
+            "plates",
+            "strawberries"
+          ],
+          "answer": "A",
+          "explanation": "蛋糕上的蠟燭符合圖中動作。 B 叉子是餐具，與圖中物品不符。C 盤子通常盛裝蛋糕。D 草莓的形狀與圖中物品不同。",
+          "option_explanations": {
+            "B": "叉子是餐具，與圖中物品不符。",
+            "C": "盤子通常盛裝蛋糕。",
+            "D": "草莓的形狀與圖中物品不同。",
+            "A": "蛋糕上的蠟燭符合圖中動作。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "字義與語境"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111P-reading-001.png"
+        },
+        {
+          "number": 2,
+          "prompt": "The movie starts at two o’clock, ______ let’s meet at the theater at one forty-five.",
+          "options": [
+            "so",
+            "or",
+            "if",
+            "because"
+          ],
+          "answer": "A",
+          "explanation": "前句交代電影時間，後句提出因此提早集合的建議。 B or 表示選擇。C if 表示條件。D because 會顛倒因果關係。",
+          "option_explanations": {
+            "B": "or 表示選擇。",
+            "C": "if 表示條件。",
+            "D": "because 會顛倒因果關係。",
+            "A": "前句交代電影時間，後句提出因此提早集合的建議。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Peter is afraid of the dark. He even leaves the ______ on when sleeping.",
+          "options": [
+            "computer",
+            "fans",
+            "lights",
+            "music"
+          ],
+          "answer": "C",
+          "explanation": "怕黑所以睡覺也開著燈，leave the lights on 表示讓燈亮著。 A 電腦與怕黑無直接關係。B 風扇不照明。D 音樂無法照亮房間。",
+          "option_explanations": {
+            "A": "電腦與怕黑無直接關係。",
+            "B": "風扇不照明。",
+            "D": "音樂無法照亮房間。",
+            "C": "怕黑所以睡覺也開著燈，leave the lights on 表示讓燈亮著。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "字義與語境"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Pam is a ______ baseball player; she has more fans than any other player on her team.",
+          "options": [
+            "boring",
+            "heavy",
+            "popular",
+            "rich"
+          ],
+          "answer": "C",
+          "explanation": "球迷比隊友多，表示受歡迎，選 popular。 A boring 是無聊的。B heavy 是重的。D rich 是富有的，題目未提財富。",
+          "option_explanations": {
+            "A": "boring 是無聊的。",
+            "B": "heavy 是重的。",
+            "D": "rich 是富有的，題目未提財富。",
+            "C": "球迷比隊友多，表示受歡迎，選 popular。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "字義與語境"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "I did not do my homework, so my teacher said I ______ stay after school to finish it.",
+          "options": [
+            "failed to",
+            "had to",
+            "hoped to",
+            "used to"
+          ],
+          "answer": "B",
+          "explanation": "had to 表示必須留下完成作業。 A failed to 表示未能。C hoped to 表示希望。D used to 表示過去習慣。",
+          "option_explanations": {
+            "A": "failed to 表示未能。",
+            "C": "hoped to 表示希望。",
+            "D": "used to 表示過去習慣。",
+            "B": "had to 表示必須留下完成作業。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Kevin has only enough money for the bag or the shoes. That is a hard ______ to make because he likes them both.",
+          "options": [
+            "choice",
+            "gift",
+            "rule",
+            "trick"
+          ],
+          "answer": "A",
+          "explanation": "在包包和鞋子間二選一是 choice，make a choice 是做選擇。 B gift 是禮物。C rule 是規則。D trick 是把戲，皆不符合選擇情境。",
+          "option_explanations": {
+            "B": "gift 是禮物。",
+            "C": "rule 是規則。",
+            "D": "trick 是把戲，皆不符合選擇情境。",
+            "A": "在包包和鞋子間二選一是 choice，make a choice 是做選擇。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "字義與語境"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "It was ______ for us to answer the math question because we’ve done the same kind of questions many times.",
+          "options": [
+            "common",
+            "easy",
+            "safe",
+            "special"
+          ],
+          "answer": "B",
+          "explanation": "做過多次同類題目，因此覺得容易，用 easy。 A common 描述常見。C safe 描述安全。D special 描述特殊。",
+          "option_explanations": {
+            "A": "common 描述常見。",
+            "C": "safe 描述安全。",
+            "D": "special 描述特殊。",
+            "B": "做過多次同類題目，因此覺得容易，用 easy。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "字義與語境"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "Although it took me lots of time ______ a big meal for ten people, I was happy that everyone enjoyed it.",
+          "options": [
+            "prepare",
+            "to prepare",
+            "preparing",
+            "prepared"
+          ],
+          "answer": "B",
+          "explanation": "it took someone time to do something 使用不定詞。 A prepare 缺少 to。C preparing 不符合此句型。D prepared 是過去式或過去分詞。",
+          "option_explanations": {
+            "A": "prepare 缺少 to。",
+            "C": "preparing 不符合此句型。",
+            "D": "prepared 是過去式或過去分詞。",
+            "B": "it took someone time to do something 使用不定詞。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "Don’t let the children swim in the river. We don’t know how ______ it is. It could be dangerous.",
+          "options": [
+            "deep",
+            "far",
+            "long",
+            "thick"
+          ],
+          "answer": "A",
+          "explanation": "河水有多深用 how deep，深度與游泳危險相關。 B far 指距離。C long 指長度。D thick 指厚度。",
+          "option_explanations": {
+            "B": "far 指距離。",
+            "C": "long 指長度。",
+            "D": "thick 指厚度。",
+            "A": "河水有多深用 how deep，深度與游泳危險相關。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "字義與語境"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Bob is ______ of the boys in the family. He never does any housework. His brothers at least take out the garbage sometimes.",
+          "options": [
+            "lazier",
+            "the lazy",
+            "the lazier",
+            "the laziest"
+          ],
+          "answer": "D",
+          "explanation": "家中男孩比較，the laziest of the boys 表示最懶。 A lazier 缺比較對象且不合最高級。B the lazy 缺最高級。C the lazier 通常比較兩者。",
+          "option_explanations": {
+            "A": "lazier 缺比較對象且不合最高級。",
+            "B": "the lazy 缺最高級。",
+            "C": "the lazier 通常比較兩者。",
+            "D": "家中男孩比較，the laziest of the boys 表示最懶。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "Aunt Gina has lived in this town for more than sixty years, so she ______ it very well.",
+          "options": [
+            "will know",
+            "knew",
+            "knows",
+            "was going to know"
+          ],
+          "answer": "C",
+          "explanation": "她住了六十多年，現在很熟悉小鎮，用 knows 表示現況。 A will know 指未來。B knew 指過去。D was going to know 表過去預期，皆不符合現在狀態。",
+          "option_explanations": {
+            "A": "will know 指未來。",
+            "B": "knew 指過去。",
+            "D": "was going to know 表過去預期，皆不符合現在狀態。",
+            "C": "她住了六十多年，現在很熟悉小鎮，用 knows 表示現況。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "We won’t see the sun even after the typhoon leaves, because the news said that heavier rain will soon ______ .",
+          "options": [
+            "catch",
+            "follow",
+            "move",
+            "stop"
+          ],
+          "answer": "B",
+          "explanation": "follow 表示接著發生，颱風離開後會有更大雨勢。 A catch 是接住。C move 是移動。D stop 是停止，與 heavier rain 接續語意不符。",
+          "option_explanations": {
+            "A": "catch 是接住。",
+            "C": "move 是移動。",
+            "D": "stop 是停止，與 heavier rain 接續語意不符。",
+            "B": "follow 表示接著發生，颱風離開後會有更大雨勢。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "字義與語境"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "Yesterday when I got home from work, my brother ______ for dinner, so he invited me to join him.",
+          "options": [
+            "goes out",
+            "went out",
+            "has gone out",
+            "was going out"
+          ],
+          "answer": "D",
+          "explanation": "昨天到家時哥哥正要外出，用 was going out 表示當時的行動。 A goes out 是現在式。B went out 強調已外出。C has gone out 與 yesterday 的明確過去時間不合。",
+          "option_explanations": {
+            "A": "goes out 是現在式。",
+            "B": "went out 強調已外出。",
+            "C": "has gone out 與 yesterday 的明確過去時間不合。",
+            "D": "昨天到家時哥哥正要外出，用 was going out 表示當時的行動。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "You were ______ not to lend Amy money. She never gives back what she borrows.",
+          "options": [
+            "crazy",
+            "helpful",
+            "wise",
+            "wrong"
+          ],
+          "answer": "C",
+          "explanation": "不借錢給不還錢的人是明智的，wise 符合評價。 A crazy 是瘋狂的。B helpful 是有幫助的。D wrong 表示做錯，與後句理由相反。",
+          "option_explanations": {
+            "A": "crazy 是瘋狂的。",
+            "B": "helpful 是有幫助的。",
+            "D": "wrong 表示做錯，與後句理由相反。",
+            "C": "不借錢給不還錢的人是明智的，wise 符合評價。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "字義與語境"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "Have you found a summer job yet? Mr. Firth ______ someone to take care of his kids during the vacation. Maybe you can talk to him.",
+          "options": [
+            "has looked for",
+            "is looking for",
+            "looks for",
+            "was looking for"
+          ],
+          "answer": "B",
+          "explanation": "目前正在找人照顧孩子，使用 is looking for。 A has looked for 強調已搜尋。C looks for 表習慣。D was looking for 指過去正在尋找。",
+          "option_explanations": {
+            "A": "has looked for 強調已搜尋。",
+            "C": "looks for 表習慣。",
+            "D": "was looking for 指過去正在尋找。",
+            "B": "目前正在找人照顧孩子，使用 is looking for。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "David looked out of the balcony window and saw a woman get in his car ______ away.",
+          "options": [
+            "drive",
+            "drove",
+            "and drive",
+            "and drove"
+          ],
+          "answer": "C",
+          "explanation": "saw a woman get in his car and drive away，以 and 連接兩個原形動詞。 A 缺連接詞。B drove 是過去式。D and drove 破壞 get 與 drive 的平行結構。",
+          "option_explanations": {
+            "A": "缺連接詞。",
+            "B": "drove 是過去式。",
+            "D": "and drove 破壞 get 與 drive 的平行結構。",
+            "C": "saw a woman get in his car and drive away，以 and 連接兩個原形動詞。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 17,
+          "prompt": "The police haven’t found the little girl who ______ at a supermarket. They’ll keep doing all they can to find her.",
+          "options": [
+            "took away",
+            "taken away",
+            "has taken away",
+            "was taken away"
+          ],
+          "answer": "D",
+          "explanation": "女孩在超市被帶走，使用過去式被動 was taken away。 A took away 缺被帶走的被動結構。B taken away 缺助動詞。C has taken away 是主動且缺受詞。",
+          "option_explanations": {
+            "A": "took away 缺被帶走的被動結構。",
+            "B": "taken away 缺助動詞。",
+            "C": "has taken away 是主動且缺受詞。",
+            "D": "女孩在超市被帶走，使用過去式被動 was taken away。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "Buses to the airport only come once every hour, and we just missed ______ . Why don’t we take a taxi?",
+          "options": [
+            "another",
+            "it",
+            "one",
+            "them"
+          ],
+          "answer": "C",
+          "explanation": "one 代替一班公車，表示剛錯過一班。 A another 表另一班，缺乏已提及另一班的語境。B it 指特定公車。D them 是複數。",
+          "option_explanations": {
+            "A": "another 表另一班，缺乏已提及另一班的語境。",
+            "B": "it 指特定公車。",
+            "D": "them 是複數。",
+            "C": "one 代替一班公車，表示剛錯過一班。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "Ariel ______ every night for a week before her Chinese test and got a very good grade.",
+          "options": [
+            "studied",
+            "studies",
+            "has studied",
+            "was going to study"
+          ],
+          "answer": "A",
+          "explanation": "考前讀書及得到好成績是過去事件，使用 studied。 B studies 是現在式。C has studied 不配合明確過去敘述。D was going to study 表過去計畫。",
+          "option_explanations": {
+            "B": "studies 是現在式。",
+            "C": "has studied 不配合明確過去敘述。",
+            "D": "was going to study 表過去計畫。",
+            "A": "考前讀書及得到好成績是過去事件，使用 studied。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "句型與語法"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "While reading this story, Brad saw the word “trolling” and didn’t know what it meant. He found several meanings of the word in a dictionary. Which one should Brad choose? Josh turned off the screen and sat back. “Why are they trolling me like this?” He didn’t understand. They wanted him to share what he thought about the show, and he did. And now look what he got. In the end, all they wanted was nice words.",
+          "options": [
+            "To celebrate in song.",
+            "To make someone or something move around.",
+            "To pull a fishing line through the water, often from a boat.",
+            "To write something on the Internet to hurt someone or make them angry."
+          ],
+          "answer": "D",
+          "explanation": "screen 和他分享看法後收到負面回應，trolling 指在網路上挑釁。 A 指唱歌慶祝。B 指使人或物移動。C 指拖曳釣線，皆與網路互動無關。",
+          "option_explanations": {
+            "A": "指唱歌慶祝。",
+            "B": "指使人或物移動。",
+            "C": "指拖曳釣線，皆與網路互動無關。",
+            "D": "screen 和他分享看法後收到負面回應，trolling 指在網路上挑釁。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "字義與語境"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tea-Rock 公告",
+      "skill_type": "reading",
+      "instructions": "閱讀題組資料，選出最佳答案。",
+      "passage": "",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "What does Tea-Rock celebrate?",
+          "options": [
+            "Their sales in 20 countries.",
+            "The coming out of their 20th kind of tea.",
+            "Their 20th year of business.",
+            "The opening of their 20th store in the USA."
+          ],
+          "answer": "A",
+          "explanation": "公告寫 Thank You for Being with Us for Twenty Summers & Winters，表示營業滿二十年。 A 未提銷售至二十國。 B 未提第二十款茶。 C 二十年紀念符合公告。 D 未提美國第二十家店。",
+          "option_explanations": {
+            "A": "未提銷售至二十國。",
+            "B": "未提第二十款茶。",
+            "C": "二十年紀念符合公告。",
+            "D": "未提美國第二十家店。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Tea-Rock 公告"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9604.png"
+        },
+        {
+          "number": 22,
+          "prompt": "Here is the postcard Jason is going to send to Tea-Rock 20. What else does he need to put on the postcard before he sends it?",
+          "options": [
+            "His age.",
+            "His address.",
+            "His birthday.",
+            "Another picture of the tea cup."
+          ],
+          "answer": "C",
+          "explanation": "公告要求姓名、生日、電話、地址、電子郵件及最愛的茶。明信片已有其他資料，缺生日。 A 公告要求生日而非年齡。 B 圖中已有寄送地址。 C 缺少生日。 D 已貼兩張茶杯圖片。",
+          "option_explanations": {
+            "A": "公告要求生日而非年齡。",
+            "B": "圖中已有寄送地址。",
+            "C": "缺少生日。",
+            "D": "已貼兩張茶杯圖片。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Tea-Rock 公告"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9604.png"
+        }
+      ],
+      "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9604.png"
+    },
+    {
+      "title": "糖分資訊圖表",
+      "skill_type": "reading",
+      "instructions": "閱讀題組資料，選出最佳答案。",
+      "passage": "",
+      "questions": [
+        {
+          "number": 23,
+          "prompt": "What can we learn about sugar from the infographic?",
+          "options": [
+            "There are 4 g of sugar in 66 g of ice cream.",
+            "A woman can eat as much sugar a day as a man can.",
+            "Taiwan eats more sugar for each person than the US does.",
+            "400 ml of rice milk has less sugar than 400 ml of grape juice."
+          ],
+          "answer": "D",
+          "explanation": "圖表列出 400 ml 米漿與葡萄汁的糖量，米漿較少。 A 66 g 冰淇淋圖示不是 4 g 糖。 B 女性與男性建議量不同。 C 台灣與美國每人糖量相同。 D 米漿糖量較少。",
+          "option_explanations": {
+            "A": "66 g 冰淇淋圖示不是 4 g 糖。",
+            "B": "女性與男性建議量不同。",
+            "C": "台灣與美國每人糖量相同。",
+            "D": "米漿糖量較少。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "糖分資訊圖表"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9605.png"
+        },
+        {
+          "number": 24,
+          "prompt": "What can be a reason why the list of “Sugar that is hidden in foods and drinks” is put in the infographic?",
+          "options": [
+            "To help us understand how sugar hurts our body.",
+            "To show what kinds of foods and drinks are popular with children.",
+            "To tell us that we often have more sugar than we can without knowing it.",
+            "To let us know how much sugar is enough to make foods and drinks taste good."
+          ],
+          "answer": "C",
+          "explanation": "隱藏糖量清單提醒讀者食物飲料可能含有未察覺的糖。 A 身體傷害另有圖示說明。 B 清單未比較兒童喜好。 C 隱藏糖量支持此項。 D 清單沒有說明最佳調味量。",
+          "option_explanations": {
+            "A": "身體傷害另有圖示說明。",
+            "B": "清單未比較兒童喜好。",
+            "C": "隱藏糖量支持此項。",
+            "D": "清單沒有說明最佳調味量。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "糖分資訊圖表"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9605.png"
+        }
+      ],
+      "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9605.png"
+    },
+    {
+      "title": "Pinterest 對話",
+      "skill_type": "reading",
+      "instructions": "閱讀題組資料，選出最佳答案。",
+      "passage": "Darrell : Marina…Marina…MARINA! Marina : Oh, sorry. I didn’t hear you. I was thinking about my homework. Darrell : What’s it about? Marina : Well, I need to draw a future house for my art class, but I haven’t got any ideas. Maybe I should go to the library and look for something useful. Darrell : Or you can try Pinterest. Marina : Isn’t it a shopping app? Darrell : Not really. Many people share their works on Pinterest and tell you how they made them. I’m sure you can get some ideas there. Marina : Sounds like you use it often. Darrell : Yeah. Just last week I went there and found the A to Z of making chocolate cake—from choosing good chocolate to baking the cake to making sugar flowers on top. Marina : Really? I’ll check it out later. Thanks a lot.",
+      "questions": [
+        {
+          "number": 25,
+          "prompt": "Why did Darrell tell Marina to go to Pinterest?",
+          "options": [
+            "To find some examples for her homework.",
+            "To shop for things that are needed for art classes.",
+            "To meet new friends who have the same interests.",
+            "To share her works and tell people how they are made."
+          ],
+          "answer": "A",
+          "explanation": "Marina 要找未來房屋設計靈感，Darrell 說 Pinterest 可取得 ideas。 A 找作業範例符合需求。 B 他否定主要是購物用途。 C 未提交友。 D 分享作品的是平台上的其他人。",
+          "option_explanations": {
+            "A": "找作業範例符合需求。",
+            "B": "他否定主要是購物用途。",
+            "C": "未提交友。",
+            "D": "分享作品的是平台上的其他人。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Pinterest 對話"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 26,
+          "prompt": "What does it mean when you learn something from A to Z?",
+          "options": [
+            "You can learn it at any time.",
+            "You learn it in a baking class.",
+            "You learn everything about it.",
+            "You spend all your life learning it."
+          ],
+          "answer": "C",
+          "explanation": "後文從選巧克力到烘烤及裝飾，表示完整學習。 A at any time 是時間自由。 B 未限定烘焙課。 C 從頭到尾學完整。 D 未表示花一輩子。",
+          "option_explanations": {
+            "A": "at any time 是時間自由。",
+            "B": "未限定烘焙課。",
+            "C": "從頭到尾學完整。",
+            "D": "未表示花一輩子。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Pinterest 對話"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tabata training",
+      "skill_type": "reading",
+      "instructions": "閱讀題組資料，選出最佳答案。",
+      "passage": "The problem of long working hours is a real headache in our country. It kills many people every year (see Figure 1), and many companies are trying to change that. They have at least one “No Overtime Day” in a week, and it is often Wednesday. On “No Overtime Day,” workers are asked to leave their offices before 8 p.m. At 8 p.m., companies play the song “There’s Always Tomorrow” and turn off all the lights. However, after the workers walk out of their offices, they don’t go home. Some go back later, turn on their table lamps, and keep working, and others find somewhere else to work until very late at night. Restaurants and coffee shops are busier on Wednesday evenings, and they have started selling drinks and meals for these workers. But why do these people keep working? A study shows that workers who work more hours often have a bigger chance to get paid more and rise higher in their companies. This is true for both men and women (see Figure 2). Working long hours has become a way to show that people are hard-working. Clearly, this must be changed before the problem gets any worse.",
+      "questions": [
+        {
+          "number": 27,
+          "prompt": "Which idea is talked about in the first paragraph of the reading?",
+          "options": [
+            "How you should do Tabata training.",
+            "What is the best time for Tabata training.",
+            "Who first had the idea of Tabata training.",
+            "How often you should do Tabata training."
+          ],
+          "answer": "A",
+          "explanation": "第一段說明運動二十秒、休息十秒並重複，且列出動作。 A 說明訓練方式。 B 未指定最佳時間。 C 未介紹創始者。 D 未建議每週頻率。",
+          "option_explanations": {
+            "A": "說明訓練方式。",
+            "B": "未指定最佳時間。",
+            "C": "未介紹創始者。",
+            "D": "未建議每週頻率。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Tabata training"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 28,
+          "prompt": "Who might find that Tabata training is right for them?",
+          "options": [
+            "People who enjoy team sports.",
+            "People who want to start exercising.",
+            "People who want to fix their heart problems.",
+            "People who already have a habit of exercising."
+          ],
+          "answer": "D",
+          "explanation": "末段指出喜歡運動但沒時間去健身房的人可能適合。 A 未以團隊運動為條件。 B 很少運動者可能不適合。 C 心臟有問題者應避免。 D 已有運動習慣者較符合。",
+          "option_explanations": {
+            "A": "未以團隊運動為條件。",
+            "B": "很少運動者可能不適合。",
+            "C": "心臟有問題者應避免。",
+            "D": "已有運動習慣者較符合。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Tabata training"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        },
+        {
+          "number": 29,
+          "prompt": "Which is true about Tabata training?",
+          "options": [
+            "It is difficult to learn the moves.",
+            "You are free to choose your own moves.",
+            "You need a large space to do the exercises.",
+            "You cannot rest between moves if you want the afterburn."
+          ],
+          "answer": "B",
+          "explanation": "第一段說 You can decide yourself what moves to do。 A 動作不難學。 B 可自行選動作。 C 不需要太多空間。 D 每段間可休息十秒。",
+          "option_explanations": {
+            "A": "動作不難學。",
+            "B": "可自行選動作。",
+            "C": "不需要太多空間。",
+            "D": "每段間可休息十秒。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Tabata training"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Modern Workplace",
+      "skill_type": "reading",
+      "instructions": "閱讀題組資料，選出最佳答案。",
+      "passage": "The problem of long working hours is a real headache in our country. It kills many people every year (see",
+      "questions": [
+        {
+          "number": 30,
+          "prompt": "There are four important points in the report: a. What “No Overtime Day” is b. Why “No Overtime Day” fails c. Why there is “No Overtime Day” in the country d. How workers deal with “No Overtime Day” How are they ordered in the report?",
+          "options": [
+            "a → c → d → b.",
+            "a → d → c → b.",
+            "c → a → b → d.",
+            "c → a → d → b."
+          ],
+          "answer": "D",
+          "explanation": "文章先談加班問題，再解釋制度、員工反應及失敗原因，順序 c、a、d、b。 A 先介紹制度才談原因順序不符。 B 將原因放在員工反應後。 C 將失敗原因放在員工反應前。 D 符合文章順序。",
+          "option_explanations": {
+            "A": "先介紹制度才談原因順序不符。",
+            "B": "將原因放在員工反應後。",
+            "C": "將失敗原因放在員工反應前。",
+            "D": "符合文章順序。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Modern Workplace"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9609.png"
+        },
+        {
+          "number": 31,
+          "prompt": "What does this mean in the report?",
+          "options": [
+            "The way workers show they are hard-working.",
+            "Restaurants and coffee shops open until very late at night.",
+            "Workers do not go home when they walk out of the office.",
+            "The number of workers who get paid more and rise higher in the company."
+          ],
+          "answer": "A",
+          "explanation": "this 指前句長時間工作成為勤奮表現的現象。 A 指涉正確。 B 餐廳營業時間是例子。 C 離開辦公室是員工行動。 D 加薪升遷人數並非指涉內容。",
+          "option_explanations": {
+            "A": "指涉正確。",
+            "B": "餐廳營業時間是例子。",
+            "C": "離開辦公室是員工行動。",
+            "D": "加薪升遷人數並非指涉內容。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Modern Workplace"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9609.png"
+        },
+        {
+          "number": 32,
+          "prompt": "What can we learn from Figure 1 and Figure 2?",
+          "options": [
+            "Long working hours killed more women than men in 2014.",
+            "Long working hours kills more and more workers every year.",
+            "Men usually have a bigger chance to get paid more and rise higher when they work the same hours as women.",
+            "Men and women have almost the same chance to get paid more and rise higher when they work 2,200 hours."
+          ],
+          "answer": "D",
+          "explanation": "圖二在 2,200 小時處男女線接近，圖一也不能支持逐年增加。 A 圖一沒有提供該年男女死亡比較。 B 圖一數值有下降。 C 同工時男性機會較大的敘述不符合圖二。 D 2,200 小時兩線接近。",
+          "option_explanations": {
+            "A": "圖一沒有提供該年男女死亡比較。",
+            "B": "圖一數值有下降。",
+            "C": "同工時男性機會較大的敘述不符合圖二。",
+            "D": "2,200 小時兩線接近。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Modern Workplace"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9609.png"
+        }
+      ],
+      "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9609.png"
+    },
+    {
+      "title": "Language and Power",
+      "skill_type": "reading",
+      "instructions": "閱讀題組資料，選出最佳答案。",
+      "passage": "Language and Power: Cameroon’s Story By Elisa Grant, 2 Oct 2017 In the modern world, being able to speak English is often a way to get power. However, this is not true for English speakers in Cameroon. To know why things are different in this African country, we need to go back one hundred years. In 1919, Kamerun (the name of Cameroon at the time) was cut into two parts: one belonged to France, and the other belonged to the UK. In 1960, the French Cameroon became the Republic of Cameroun, and the UK’s part joined it in 1961. The new country changed its name to the Federal Republic of Cameroon. Although both French and English are Cameroon’s official languages, only around 20% of its people speak English. Also, the government has been in French speakers’ hands since the two parts became one country. For a long time, Cameroon’s English speakers have felt they are not welcome in their own country. For example, it is very difficult for them to find jobs in the government, and they are often asked to speak French in business and at official events. They have become more resentful at the government and decided to fight for themselves. Since last year, the English speakers have tried to build their own country. Yesterday, they said in a public meeting that they were not part of Cameroon anymore. They are now a new country, “Ambazonia.” When the police tried to stop the meeting, at least eight people were killed.",
+      "questions": [
+        {
+          "number": 33,
+          "prompt": "Which map is most likely the map of Cameroon in 1962?",
+          "options": [
+            "Map A",
+            "Map B",
+            "Map C",
+            "Map D"
+          ],
+          "answer": "D",
+          "explanation": "文中指出 1960 法屬部分獨立，1961 英屬部分加入，國名改為 Federal Republic of Cameroon。 A 是早期殖民地名稱。 B 顯示法英分治。 C 未顯示正確聯邦國名與合併狀態。 D 聯邦共和國地圖符合 1962 年。",
+          "option_explanations": {
+            "A": "是早期殖民地名稱。",
+            "B": "顯示法英分治。",
+            "C": "未顯示正確聯邦國名與合併狀態。",
+            "D": "聯邦共和國地圖符合 1962 年。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Language and Power"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9612.png"
+        },
+        {
+          "number": 34,
+          "prompt": "What does resentful mean in the reading?",
+          "options": [
+            "Sad.",
+            "Angry.",
+            "Careful.",
+            "Worried."
+          ],
+          "answer": "B",
+          "explanation": "resentful 表示心懷不滿或憤怒，英語使用者對政府待遇感到不滿。 A sad 是悲傷。 B angry 最接近。 C careful 是小心。 D worried 是擔心。",
+          "option_explanations": {
+            "A": "sad 是悲傷。",
+            "B": "angry 最接近。",
+            "C": "careful 是小心。",
+            "D": "worried 是擔心。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Language and Power"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9612.png"
+        },
+        {
+          "number": 35,
+          "prompt": "What does Cameroon’s government most likely think of Ambazonia?",
+          "options": [
+            "It plans to do business with Ambazonia.",
+            "It needs Ambazonia for money and help.",
+            "It does not want to be part of Ambazonia.",
+            "It does not agree that Ambazonia is a country."
+          ],
+          "answer": "D",
+          "explanation": "警方試圖阻止宣布獨立的集會，推知政府不承認其為國家。 A 未提商業往來。 B 未提金錢援助。 C 政府未表示要加入。 D 阻止集會支持不承認的推論。",
+          "option_explanations": {
+            "A": "未提商業往來。",
+            "B": "未提金錢援助。",
+            "C": "政府未表示要加入。",
+            "D": "阻止集會支持不承認的推論。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Language and Power"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9612.png"
+        },
+        {
+          "number": 36,
+          "prompt": "What does Elisa Grant try to tell readers by talking about the history of Cameroon?",
+          "options": [
+            "Why speaking English is a way to get power.",
+            "Why English speakers in Cameroon have less power.",
+            "Why the two parts of Cameroon became one country.",
+            "Why only 20% of the people in Cameroon speak English."
+          ],
+          "answer": "B",
+          "explanation": "歷史說明法語人口與政府權力分布，解釋英語使用者較缺乏權力。 A 文章強調喀麥隆的例外。 B 符合全文主旨。 C 合併是背景。 D 百分比是背景，非主要問題。",
+          "option_explanations": {
+            "A": "文章強調喀麥隆的例外。",
+            "B": "符合全文主旨。",
+            "C": "合併是背景。",
+            "D": "百分比是背景，非主要問題。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Language and Power"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9612.png"
+        }
+      ],
+      "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9612.png"
+    },
+    {
+      "title": "The Southend Trail",
+      "skill_type": "reading",
+      "instructions": "閱讀題組資料，選出最佳答案。",
+      "passage": "THE SOUTHEND TRAIL has been popular with nature lovers for years. The 120-km trail passes beautiful lakes, crosses rivers, and goes through mountains and hills. This gives bird lovers some of the best places for birdwatching. The trail also takes you to the Southend Museum and to two famous castles, Edward Castle and Sloan Castle. It’s best to plan one day for one part of the trail and start your hike early in the morning, because each part takes at least seven hours. If you don’t want to walk, you can bike, but make sure you stay on the main trail, because the side trails are not wide enough for biking. There are two types of lodging for visitors. Camping is popular in summer, but it is only allowed on a few campgrounds (see the map). A more comfortable one is to stay at a hotel in one of the towns. You can find some very nice ones that also have breakfast.",
+      "questions": [
+        {
+          "number": 37,
+          "prompt": "What is recommended to people who are visiting the Southend Trail?",
+          "options": [
+            "Camping on the side trails.",
+            "Biking along the side trails.",
+            "Hiking one part of the trail a day.",
+            "Visiting the museum in the morning."
+          ],
+          "answer": "C",
+          "explanation": "文章建議每天走一段，清晨出發，因每段至少七小時。 A 露營僅限指定地點。 B 側道太窄不適合騎車。 C 一天走一段符合建議。 D 未建議早上參觀博物館。",
+          "option_explanations": {
+            "A": "露營僅限指定地點。",
+            "B": "側道太窄不適合騎車。",
+            "C": "一天走一段符合建議。",
+            "D": "未建議早上參觀博物館。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "The Southend Trail"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9613.png"
+        },
+        {
+          "number": 38,
+          "prompt": "What does lodging mean in the reading?",
+          "options": [
+            "A meal to have.",
+            "A place to stay in.",
+            "A time for visiting.",
+            "A way of moving around."
+          ],
+          "answer": "B",
+          "explanation": "lodging 後面列出露營與旅館，表示住宿地點。 A meal 是餐食。 B place to stay 是住宿處。 C time 是時間。 D moving around 是移動方式。",
+          "option_explanations": {
+            "A": "meal 是餐食。",
+            "B": "place to stay 是住宿處。",
+            "C": "time 是時間。",
+            "D": "moving around 是移動方式。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "The Southend Trail"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9613.png"
+        },
+        {
+          "number": 39,
+          "prompt": "Kaylen will start his trip from Cove. He plans to visit one of the old castles. He also wants to go birdwatching near the river. Which parts of the trail should Kaylen go on?",
+          "options": [
+            "Parts 1 and 2.",
+            "Parts 1 and 2a.",
+            "Parts 2 and 3.",
+            "Parts 4 and 4a."
+          ],
+          "answer": "A",
+          "explanation": "地圖從 Cove 出發，沿第 1、2 段可到城堡與河邊觀鳥區。 A 路線符合兩項需求。 B 2a 支線不符合完整路線。 C 未從 Cove 進入第 1 段。 D 第 4 段非從 Cove 出發的所需路線。",
+          "option_explanations": {
+            "A": "路線符合兩項需求。",
+            "B": "2a 支線不符合完整路線。",
+            "C": "未從 Cove 進入第 1 段。",
+            "D": "第 4 段非從 Cove 出發的所需路線。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "The Southend Trail"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9613.png"
+        }
+      ],
+      "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9613.png"
+    },
+    {
+      "title": "Palindromes and anagrams",
+      "skill_type": "reading",
+      "instructions": "閱讀題組資料，選出最佳答案。",
+      "passage": "English words are made of 26 letters, and palindromes and anagrams are two kinds of word games about spelling. A palindrome is a word or a sentence that reads the same from left to right or from right to left, 40 , “eye,” “Bob,” “my gym,” and “Was it a car or a cat I saw?” An anagram of a word or words is made by putting the letters of the word or words in a different way. Look at the words and their anagrams below. Can you think of other possible anagrams of these words? Anagrams are often longer words that don’t really mean anything but are fun to say. Sometimes they can even mean something 42 , like when a common word, “restaurant,” becomes “Eat rats, run!” Actually, palindromes and anagrams are 43 . Palindromes can be used to learn mathematics and make music. Anagrams are also a good way to hide something. In history, people often hid their important studies in anagrams. Can you think of any other way to use them?",
+      "questions": [
+        {
+          "number": 40,
+          "prompt": "A palindrome is a word or a sentence that reads the same from left to right or from right to left, ______, “eye,” “Bob,” “my gym,” and “Was it a car or a cat I saw?”",
+          "options": [
+            "in fact",
+            "at first",
+            "of course",
+            "for example"
+          ],
+          "answer": "D",
+          "explanation": "空格後列 eye、Bob 等回文例子，用 for example 引出例子。 A in fact 表事實。 B at first 表起初。 C of course 表當然。 D for example 引例。",
+          "option_explanations": {
+            "A": "in fact 表事實。",
+            "B": "at first 表起初。",
+            "C": "of course 表當然。",
+            "D": "for example 引例。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Palindromes and anagrams"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9614.png"
+        },
+        {
+          "number": 41,
+          "prompt": "Look at the anagram chart. Which phrase can be made from the letters in “mistake”?",
+          "options": [
+            "take sit",
+            "Ms Easy",
+            "it makes",
+            "me steak"
+          ],
+          "answer": "C",
+          "explanation": "mistake 的字母重排可成 it makes。 A take sit 缺少 m 且多 t。 B Ms Easy 的字母不相同。 C it makes 使用相同字母。 D me steak 缺 i 且多 e。",
+          "option_explanations": {
+            "A": "take sit 缺少 m 且多 t。",
+            "B": "Ms Easy 的字母不相同。",
+            "C": "it makes 使用相同字母。",
+            "D": "me steak 缺 i 且多 e。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Palindromes and anagrams"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9614.png"
+        },
+        {
+          "number": 42,
+          "prompt": "Sometimes they can even mean something ______, like when a common word, “restaurant,” becomes “Eat rats, run!”",
+          "options": [
+            "strange",
+            "difficult",
+            "delicious",
+            "important"
+          ],
+          "answer": "A",
+          "explanation": "餐廳 restaurant 重排成 Eat rats, run，形成奇怪的意思，用 strange。 A strange 符合例子。 B difficult 是困難。 C delicious 是美味。 D important 是重要。",
+          "option_explanations": {
+            "A": "strange 符合例子。",
+            "B": "difficult 是困難。",
+            "C": "delicious 是美味。",
+            "D": "important 是重要。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Palindromes and anagrams"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9614.png"
+        },
+        {
+          "number": 43,
+          "prompt": "Actually, palindromes and anagrams are ______.",
+          "options": [
+            "more than just games",
+            "often played in public",
+            "not so popular as before",
+            "not first used to learn words"
+          ],
+          "answer": "A",
+          "explanation": "後文說回文可學數學、創作音樂，字母重排可隱藏訊息，顯示用途超過遊戲。 A more than just games 符合結論。 B 未說常在公共場所玩。 C 未比較流行程度。 D 未說最初用於學字。",
+          "option_explanations": {
+            "A": "more than just games 符合結論。",
+            "B": "未說常在公共場所玩。",
+            "C": "未比較流行程度。",
+            "D": "未說最初用於學字。"
+          },
+          "skill_type": "reading",
+          "knowledge_points": [
+            "閱讀理解",
+            "Palindromes and anagrams"
+          ],
+          "tags": [
+            "111會考",
+            "Reading"
+          ],
+          "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9614.png"
+        }
+      ],
+      "image_url": "https://raw.githubusercontent.com/rayen-liang/Listening/main/111%E6%9C%83%E8%80%83-%E9%96%B1%E8%AE%80-%E5%9C%9614.png"
+    }
+  ]
+}
